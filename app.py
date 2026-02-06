@@ -178,8 +178,8 @@ class HybridGraphChatbot:
                     "Entity 1": e1,
                     "Relation": r,
                     "Entity 2": e2,
-                    "Consensus": float(t.get("consensus_score", 0.5)),
-                    "Papers": int(t.get("paper_count", 1)),
+                    # "Consensus": float(t.get("consensus_score", 0.5)),
+                    # "Papers": int(t.get("paper_count", 1)),
                 }
             )
         return pd.DataFrame(rows)
